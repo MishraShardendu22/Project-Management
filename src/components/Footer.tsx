@@ -32,7 +32,7 @@ const Footer = () => {
       asChild
      >
       <a
-       href="https://www.linkedin.com/in/shardendumishra22/"
+       href="https://www.linkedin.com/in/mishrashardendu22/"
        target="_blank"
        rel="noopener noreferrer"
        aria-label="LinkedIn Profile"
